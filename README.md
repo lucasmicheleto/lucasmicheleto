@@ -14,6 +14,14 @@
 
 ---
 
+### 👋 About me
+
+.NET developer with 10+ years of experience in the Microsoft ecosystem, working on RESTful APIs, services, workers, and enterprise integrations — mainly in the financial sector. Hands-on profile, participating in architecture decisions and technical leadership of projects from requirements to delivery. Focused on quality, security, performance, and reliability.
+
+Expanding into **cloud and AI**: AWS and Azure cloud-native solutions, Docker and CI/CD, plus AI agent tooling — LLM evaluation, agent harnesses, and local model inference.
+
+---
+
 ### 🚀 What I'm building
 
 **[harness-bench](https://github.com/lucasmicheleto/harness-bench)** — an open-source benchmark that measures how much **agent harnesses** (`AGENTS.md`, skills, custom agents, rules) actually impact LLM agent performance: **tokens, speed, and effectiveness**. Zero npm dependencies, deterministic verifiers, CI green.
