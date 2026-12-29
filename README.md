@@ -4,7 +4,11 @@
 
 <p>
   <a href="https://github.com/lucasmicheleto"><img src="https://img.shields.io/badge/GitHub-lucasmicheleto-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/lucasmicheleto/"><img src="https://img.shields.io/badge/LinkedIn-lucasmicheleto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:ljmicheleto@gmail.com"><img src="https://img.shields.io/badge/Email-ljmicheleto@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=lucasmicheleto&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -15,6 +19,14 @@
 **[harness-bench](https://github.com/lucasmicheleto/harness-bench)** — an open-source benchmark that measures how much **agent harnesses** (`AGENTS.md`, skills, custom agents, rules) actually impact LLM agent performance: **tokens, speed, and effectiveness**. Zero npm dependencies, deterministic verifiers, CI green.
 
 > Currently exploring: **AI agents, LLM evaluation, local models (llama.cpp), and developer tooling**.
+
+---
+
+### 🧠 Currently learning
+
+- Agent harness design & evaluation (instructions, skills, subagents, rules)
+- Local LLM inference & quantization with llama.cpp
+- .NET 10 + AWS integrations and CI/CD practices
 
 ---
 
@@ -55,6 +67,13 @@
 | [rest-with-asp-net-10-erudio](https://github.com/lucasmicheleto/rest-with-asp-net-10-erudio) | .NET REST practice — Docker, CI/CD & AWS |
 | [text-diff-local](https://github.com/lucasmicheleto/text-diff-local) | Local text diff utility (TypeScript) |
 | [amplify-vite-react-template](https://github.com/lucasmicheleto/amplify-vite-react-template) | Amplify Gen 2 starter (Vite + React + TypeScript) |
+
+---
+
+### 📫 Connect
+
+- **LinkedIn:** [lucasmicheleto](https://www.linkedin.com/in/lucasmicheleto/)
+- **Email:** [ljmicheleto@gmail.com](mailto:ljmicheleto@gmail.com)
 
 ---
 
